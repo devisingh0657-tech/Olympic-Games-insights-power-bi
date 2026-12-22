@@ -8,17 +8,17 @@ An end-to-end Power BI project that turns six raw Olympic CSV files into a six-p
 ---
 ## Dashboard preview
 
-![Page 1 - Global Medal Overview](screenshots/page1.png)
+![Page 1 - Global Medal Overview](Screenshots/page1.png)
 
-![Page 2 - Country Insights](screenshots/page2.png)
+![Page 2 - Country Insights](Screenshots/page2.png)
 
-![Page 3 - Athlete Spotlight](screenshots/page3.png)
+![Page 3 - Athlete Spotlight](Screenshots/page3.png)
 
-![Page 4 - Sport and Event Analysis](screenshots/page4.png)
+![Page 4 - Sport and Event Analysis](Screenshots/page4.png)
 
-![Page 5 - Host Country Analysis](screenshots/page5.png)
+![Page 5 - Host Country Analysis](Screenshots/page5.png)
 
-![Page 6 - Gender and Demographics](screenshots/page6.png)
+![Page 6 - Gender and Demographics](Screenshots/page6.png)
 
 
 ## 1. Project overview
